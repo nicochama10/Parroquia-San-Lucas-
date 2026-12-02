@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="../img/logo.png" />
   <link rel="preload" href="../fonts/aileron-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="../css/estilos.css" />
+  <link rel="stylesheet" href="../css/estilos.css?v=912c01c6" />
 </head>
 <body class="bg-crema text-pizarra-oscuro font-sans antialiased">
 
@@ -69,8 +69,8 @@
       </picture>
       <div class="absolute inset-0 top-20 bg-black/40" aria-hidden="true"></div>
       <div class="absolute inset-0 top-20 flex flex-col items-center justify-center px-6 text-center">
-        <div class="flex h-52 w-36 items-center justify-center rounded-full bg-white shadow-2xl sm:h-64 sm:w-44">
-          <img src="../img/logo.png" alt="Logo da Paróquia San Lucas" class="h-36 w-auto sm:h-48" />
+        <div class="flex items-center justify-center">
+          <img src="../img/logo.png" alt="Logo da Paróquia San Lucas" class="h-36 w-auto drop-shadow-[0_6px_18px_rgba(0,0,0,0.45)] sm:h-48" />
         </div>
         <h1 class="mt-6 font-display text-xl uppercase tracking-[0.25em] text-white sm:text-2xl">Paróquia San Lucas</h1>
         <p class="font-script text-lg leading-loose text-white sm:text-xl">capela dos jovens</p>
@@ -79,14 +79,14 @@
         <i class="fa-solid fa-chevron-down text-2xl animate-bounce" aria-hidden="true"></i>
       </a>
     </section>
-    <section id="bienvenida" class="scroll-mt-20 relative overflow-hidden bg-agua py-16 sm:py-24">
+    <section id="bienvenida" class="scroll-mt-20 relative overflow-hidden bg-agua bienvenida-cielo py-14 sm:py-20">
       <div class="nube absolute -left-20 top-1/2 h-80 w-[40rem]" aria-hidden="true"></div>
       <div class="nube absolute -right-24 top-6 h-72 w-[34rem]" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-3xl text-center">
           <div id="avisos" class="mb-8 space-y-2 text-left" aria-label="Avisos paroquiais" hidden></div>
           <p class="font-script text-xl sm:text-2xl text-pizarra-oscuro">capela dos jovens · há 150 anos</p>
-          <p class="mt-2 font-display uppercase tracking-tight leading-[1] text-terracota text-[2.3rem] sm:text-6xl lg:text-8xl break-words">
+          <p class="mt-2 font-display uppercase tracking-tight leading-[1] text-terracota text-[1.9rem] sm:text-5xl lg:text-6xl break-words">
             Seguimos Jesus no meio do mundo
           </p>
           <p class="mx-auto mt-6 max-w-xl text-lg font-medium text-pizarra-oscuro/90">
@@ -163,7 +163,7 @@
   <footer id="contacto" class="bg-pizarra-oscuro text-white">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
       <div>
-        <img src="../img/logo.png" alt="" class="h-16 w-auto rounded-xl bg-white/90 p-1" />
+        <img src="../img/logo.png" alt="" class="h-16 w-auto" />
         <p class="mt-3 font-display uppercase tracking-wide">Paróquia San Lucas</p>
         <p class="font-script text-sm leading-loose text-agua-claro">capela dos jovens</p>
         <p class="mt-2 text-sm text-white/80">Seguimos Jesus no meio do mundo.</p>
@@ -202,6 +202,6 @@
       © <span id="anio">2026</span> Paróquia San Lucas · Arquidiocese de Buenos Aires. Todos os direitos reservados.
     </div>
   </footer>
-  <script src="../js/sitio.js"></script>
+  <script src="../js/sitio.js?v=c7fda49a"></script>
 </body>
 </html>

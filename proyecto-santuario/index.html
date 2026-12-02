@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="../img/logo.png" />
   <link rel="preload" href="../fonts/aileron-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="../css/estilos.css" />
+  <link rel="stylesheet" href="../css/estilos.css?v=912c01c6" />
 </head>
 <body class="bg-crema text-pizarra-oscuro font-sans antialiased">
 
@@ -87,17 +87,7 @@
 
         <!-- POEMA "El Peregrino" (Mamerto Menapace): pegar el texto dentro del div poema-texto, una linea por renglon. El bloque aparece solo cuando tiene texto. -->
         <figure class="poema mx-auto mt-12 max-w-3xl rounded-3xl border-l-8 border-agua bg-crema p-6 sm:p-8" hidden>
-          <div class="poema-texto whitespace-pre-line font-script text-lg leading-loose text-pizarra-oscuro">“El peregrino es alguien que busca.
-Se pone en camino detrás de una esperanza.
-Cree que hay para él un lugar en el mundo.
-Y lo busca, aún sin saber bien qué es lo que lo empuja, o lo atrae...
-Es un hombre que ama la vida y quiere vivirla con un para qué.
-Al ponerse en camino se expone
-a que el Dios de la vida le cambie
-el para qué de su existencia.
-Es un riesgo que a la vez que lo desea, quizás también le teme.
-Por eso busca unirse a otros, para corajear...”
-</div>
+          <div class="poema-texto whitespace-pre-line font-script text-lg leading-loose text-pizarra-oscuro"></div>
           <figcaption class="mt-4 text-sm font-bold uppercase tracking-wider text-pizarra">El Peregrino — Mamerto Menapace</figcaption>
         </figure>
       </div>
@@ -110,7 +100,7 @@ Por eso busca unirse a otros, para corajear...”
           <p class="mt-2 text-sm font-semibold text-agua"><i class="fa-regular fa-hand-pointer mr-1" aria-hidden="true"></i> Tocá cada uno para conocer su historia.</p>
         </header>
 
-                <ul id="santosLista" class="mt-12 grid gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+                <ul id="santosLista" class="mt-12 flex flex-wrap justify-center gap-4">
           <li class="santo" data-foto="carlo-acutis" data-cita="La Eucaristía es mi autopista hacia el cielo." data-bio="Un joven italiano enamorado de Jesús y de la Eucaristía. Apasionado por la informática, descubrió que también desde la vida cotidiana y la tecnología podía anunciar a Dios. Murió a los 15 años, dejando una frase: «La Eucaristía es mi autopista hacia el cielo»."><span class="titulo">San</span><span class="nombre">Carlo Acutis</span></li>
           <li class="santo" data-foto="pier-giorgio-frassati" data-cita="¡Hacia lo alto!" data-bio="Un joven italiano alegre, montañista, deportista y amigo de sus amigos. Vivió su fe sirviendo silenciosamente a los pobres y buscando siempre las alturas, también las del espíritu. Murió a los 24 años."><span class="titulo">San</span><span class="nombre">Pier Giorgio Frassati</span></li>
           <li class="santo" data-foto="teresita" data-cita="En el corazón de la Iglesia, mi Madre, yo seré el amor." data-bio="Una joven francesa que ingresó al Carmelo a los 15 años. Descubrió que la santidad no consiste en hacer cosas extraordinarias, sino en hacer las pequeñas cosas con un amor inmenso. Murió a los 24 años y hoy es doctora de la Iglesia."><span class="titulo">Santa</span><span class="nombre">Teresita del Niño Jesús</span></li>
@@ -192,7 +182,7 @@ Por eso busca unirse a otros, para corajear...”
   <footer id="contacto" class="bg-pizarra-oscuro text-white">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
       <div>
-        <img src="../img/logo.png" alt="" class="h-16 w-auto rounded-xl bg-white/90 p-1" />
+        <img src="../img/logo.png" alt="" class="h-16 w-auto" />
         <p class="mt-3 font-display uppercase tracking-wide">Parroquia San Lucas</p>
         <p class="font-script text-sm leading-loose text-agua-claro">capilla de jóvenes</p>
         <p class="mt-2 text-sm text-white/80">Seguimos a Jesús en medio del mundo.</p>
@@ -231,6 +221,6 @@ Por eso busca unirse a otros, para corajear...”
       © <span id="anio">2026</span> Parroquia San Lucas · Arquidiócesis de Buenos Aires. Todos los derechos reservados.
     </div>
   </footer>
-  <script src="../js/sitio.js"></script>
+  <script src="../js/sitio.js?v=c7fda49a"></script>
 </body>
 </html>

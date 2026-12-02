@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="../../img/logo.png" />
   <link rel="preload" href="../../fonts/aileron-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="../../css/estilos-planb.css" />
+  <link rel="stylesheet" href="../../css/estilos-planb.css?v=9526cd0e" />
   <meta name="robots" content="noindex" />
 </head>
 <body class="bg-crema text-pizarra-oscuro font-sans antialiased">
@@ -150,50 +150,86 @@
               <img src="../../img/comunidad/celebracion-3.jpg" alt="Altar preparado para la adoración" loading="lazy" class="w-[78%] shrink-0 snap-start aspect-[4/3] object-cover rounded-2xl shadow-sm sm:w-auto" />
             </div>
           <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Sacramentos</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Misas, adoraciones, confesiones, bautismos, casamientos y más.</p>
-              <div class="mt-auto"><a href="#horarios" class="mt-4 inline-block text-sm font-bold text-pizarra underline underline-offset-4">Ver horarios</a></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Sacramentos</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Misas, adoraciones, confesiones, bautismos, casamientos y más.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando"><a href="#horarios" class="act-link font-bold text-pizarra underline underline-offset-4">Ver horarios</a></span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Heloisa Costa</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Andes</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Grupo de universitarios de 18 a 23 años.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Martes por medio</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Andes</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Grupo de universitarios de 18 a 23 años.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Martes por medio</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Simón, Tomás y Sofi</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Cafarnaúm</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio de formación para madurar en la fe, para jóvenes y adultos.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Cafarnaúm</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio de formación para madurar en la fe, para jóvenes y adultos.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Tobías Bracco</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Mesa Joven</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Un encuentro para compartir una etapa del camino del peregrino.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Último miércoles de cada mes</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Mesa Joven</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Un encuentro para compartir una etapa del camino del peregrino.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Último miércoles de cada mes</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Tobías, Mili T., Eusebio, Jose, Mili C., Iña, Cata y Luli</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Músicos</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio de alabanzas, Vía Crucis (Cuaresma) y Vía Lucis (Pascua).</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Músicos</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio de alabanzas, Vía Crucis (Cuaresma) y Vía Lucis (Pascua).</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Uri Arcodaci</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Caná</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para matrimonios jóvenes y noviazgos.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Caná</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para matrimonios jóvenes y noviazgos.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">P. Santiago</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Pascua Joven</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para jóvenes de 20 a 30 años y la comunidad, para profundizar la Semana Santa.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Marzo / abril</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Pascua Joven</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para jóvenes de 20 a 30 años y la comunidad, para profundizar la Semana Santa.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Marzo / abril</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Mili Torrez</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Cenáculos</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Grupos de vida.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Cenáculos</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Grupos de vida.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Mili Torrez</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva">
-              <h4 class="text-xl font-extrabold">Mesa de Adolescentes</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Para chicos de 1.º a 5.º año del secundario.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-malva transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Espiritualidad" data-dimcolor="bg-malva" data-icono="fa-solid fa-church">
+              <h4 class="act-nombre text-xl font-extrabold">Mesa de Adolescentes</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Para chicos de 1.º a 5.º año del secundario.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info"></p><p class="act-contacto">Delfi G. y Juan Pedro</p></div>
             </article>
           </div>
         </div>
@@ -211,35 +247,59 @@
               <img src="../../img/comunidad/servicio-3.jpg" alt="Mesa abierta un sábado al mediodía" loading="lazy" class="w-[78%] shrink-0 snap-start aspect-[4/3] object-cover rounded-2xl shadow-sm sm:w-auto" />
             </div>
           <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Mesa Abierta</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para compartir la fe y vivencias con nuestros hermanos en situación de calle.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Sábados al mediodía</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Mesa Abierta</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para compartir la fe y vivencias con nuestros hermanos en situación de calle.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Un sábado al mes</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Un almuerzo llevado adelante por personas de la comunidad, que sostienen, preparan y comparten la mesa, buscando compartir vivencias con quienes lo necesitan.</p><p class="act-contacto">Jose Aguirre</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Gólgota</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para jóvenes varones mayores de 18 que quieran vivir una caridad concreta visitando el penal de menores.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Sábado por medio</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Gólgota</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para jóvenes varones mayores de 18 que quieran vivir una caridad concreta visitando el penal de menores.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Sábado por medio</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Se busca acompañar a los jóvenes del penal a través de partidos de fútbol y catequesis para dar a conocer a Jesús.</p><p class="act-contacto">Matías Aita</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Samaría</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Voluntariado en el Hospital de Clínicas.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Samaría</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Voluntariado en el Hospital de Clínicas.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Los martes durante el año, al mediodía</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Jóvenes de la comunidad participan del programa de voluntariado del Hospital de Clínicas, donde acompañan, asisten y ayudan a nuestros hermanos enfermos.</p><p class="act-contacto">Jose Aguirre</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Escuela de vida misionera</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para jóvenes de 23 a 35 años que busquen misionar de una manera distinta y madura.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Enero</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Escuela de vida misionera</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para jóvenes de 23 a 35 años que busquen misionar de una manera distinta y madura.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Enero</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Jóvenes profesionales que misionan en Manzano Amargo, Neuquén, recibiendo catequesis formativa de una vida misionera y llevándola a la práctica.</p><p class="act-contacto">Mili Cifre y Jose Aguirre</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Tepeyac</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Trabajo comunitario en el jardín, entre otros.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Tepeyac</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Trabajo comunitario en el jardín, entre otros.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Viernes durante el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Miembros de la comunidad se encuentran para mantener y cuidar los espacios comunes: salones, jardín, etc.</p><p class="act-contacto">Renato</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral">
-              <h4 class="text-xl font-extrabold">Jornada Misionera</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Misión abierta a toda la comunidad, para jóvenes y adultos, en una localidad de la provincia de Buenos Aires.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Durante el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-coral transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Caridad" data-dimcolor="bg-coral" data-icono="fa-solid fa-hand-holding-heart">
+              <h4 class="act-nombre text-xl font-extrabold">Jornada Misionera</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Misión abierta a toda la comunidad, para jóvenes y adultos, en una localidad de la provincia de Buenos Aires.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Octubre</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Jóvenes y adultos de nuestra comunidad van a misionar durante el día a una comunidad de San Miguel.</p><p class="act-contacto">Delfi Gastelumendi, Mili Cifre y Jose Aguirre</p></div>
             </article>
           </div>
         </div>
@@ -257,30 +317,50 @@
               <img src="../../img/comunidad/fraternidad-3.jpg" alt="Grupo de jóvenes de la comunidad" loading="lazy" class="w-[78%] shrink-0 snap-start aspect-[4/3] object-cover rounded-2xl shadow-sm sm:w-auto" />
             </div>
           <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta">
-              <h4 class="text-xl font-extrabold">Eventos</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Fiestas patronales, cena de fin de año, peñas y festa junina.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Fraternidad" data-dimcolor="bg-menta" data-icono="fa-solid fa-people-group">
+              <h4 class="act-nombre text-xl font-extrabold">Eventos</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Fiestas patronales, Fiesta de Guadalupe, peñas y festa junina.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Fechas especiales durante el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Espacios de encuentros festivos con toda la comunidad para compartir y celebrar la alegría de la fe.</p><p class="act-contacto">Consejo Pastoral</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta">
-              <h4 class="text-xl font-extrabold">Peregrinaciones</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">A Luján y a la Mariápolis.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Octubre / noviembre</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Fraternidad" data-dimcolor="bg-menta" data-icono="fa-solid fa-people-group">
+              <h4 class="act-nombre text-xl font-extrabold">Peregrinaciones</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">A Luján y a Mariápolis.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Octubre / noviembre</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Una propuesta para caminar juntos, con sencillez, como en las primeras peregrinaciones, impulsados por la oración, la fraternidad y el deseo de llegar al destino.</p><p class="act-contacto">Euse y Jose / Sofi e Iña</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta">
-              <h4 class="text-xl font-extrabold">Servicios comunitarios</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Consejos, servidores de la Comunión y de la Hospitalidad.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Fraternidad" data-dimcolor="bg-menta" data-icono="fa-solid fa-people-group">
+              <h4 class="act-nombre text-xl font-extrabold">Servicios comunitarios</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Consejos, servidores de la Comunión, de la Hospitalidad y de la música.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Servicios brindados a la comunidad a través de la comunión, la hospitalidad, la música y distintos consejos que buscan el cuidado y crecimiento de nuestra capilla.</p><p class="act-contacto">Mili T. y Adrián / Luli y Cata</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta">
-              <h4 class="text-xl font-extrabold">Mesa de Padrinos</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Dos encuentros para compartir con los padrinos las vivencias y avances de nuestra comunidad.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Marzo / octubre</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Fraternidad" data-dimcolor="bg-menta" data-icono="fa-solid fa-people-group">
+              <h4 class="act-nombre text-xl font-extrabold">Mesa de Padrinos</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Dos encuentros para compartir con los padrinos las vivencias y avances de nuestra comunidad.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Marzo / octubre</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">A través del Programa de Padrinazgo, personas cercanas a nuestra comunidad deciden acompañar esta misión de manera mensual haciendo un aporte económico voluntario.</p><p class="act-contacto">Mili Torrez</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta">
-              <h4 class="text-xl font-extrabold">Jornada de estudio</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio para estudiar juntos y encontrarnos con Dios.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-menta transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Fraternidad" data-dimcolor="bg-menta" data-icono="fa-solid fa-people-group">
+              <h4 class="act-nombre text-xl font-extrabold">Jornada de estudio</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio para estudiar juntos y encontrarnos con Dios.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Una vez al mes, durante el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Jóvenes que una vez por mes se juntan a estudiar, ofreciendo ese rato de estudio como rato de oración.</p><p class="act-contacto">Luisi Valera y Marti Gascue</p></div>
             </article>
           </div>
         </div>
@@ -298,25 +378,41 @@
               <img src="../../img/comunidad/anuncio-3.jpg" alt="Jóvenes de la comunidad" loading="lazy" class="w-[78%] shrink-0 snap-start aspect-[4/3] object-cover rounded-2xl shadow-sm sm:w-auto" />
             </div>
           <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar">
-              <h4 class="text-xl font-extrabold">Catequesis Jóvenes</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Espacio de formación para jóvenes, especialmente para la Confirmación.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Mayo / junio</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Anuncio" data-dimcolor="bg-ambar" data-icono="fa-solid fa-bullhorn">
+              <h4 class="act-nombre text-xl font-extrabold">Catequesis Jóvenes</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Espacio de formación para jóvenes, especialmente para la Confirmación.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Mayo / junio</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Se busca acompañar y preparar a jóvenes que quieran recibir el sacramento a través de catequesis y grupo de vida.</p><p class="act-contacto">Mili T., Pablo y P. Santiago</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar">
-              <h4 class="text-xl font-extrabold">Retiro Jordán</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Retiro de impacto para jóvenes que quieran tener un triple encuentro: con Jesús, con ellos mismos y con los demás.</p>
-              <div class="mt-auto"><p class="mt-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-pizarra px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-white"><i class="fa-regular fa-clock" aria-hidden="true"></i> Próximamente</span></p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Anuncio" data-dimcolor="bg-ambar" data-icono="fa-solid fa-bullhorn">
+              <h4 class="act-nombre text-xl font-extrabold">Retiro Jordán</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Retiro de impacto para jóvenes que quieran tener un triple encuentro: con Jesús, con ellos mismos y con los demás.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Abril / mayo</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Un espacio para aquellos que busquen su primer encuentro con Jesús, llevado adelante por jóvenes de nuestra comunidad.</p><p class="act-contacto">Mili Cifre</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar">
-              <h4 class="text-xl font-extrabold">Alpha</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Un curso para buscar el sentido de la fe.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> De marzo a julio</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Anuncio" data-dimcolor="bg-ambar" data-icono="fa-solid fa-bullhorn">
+              <h4 class="act-nombre text-xl font-extrabold">Alpha</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Un espacio para buscar el sentido de la fe.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">De marzo a julio</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Espacio abierto para cenar, compartir y dialogar sobre las grandes preguntas de la vida.</p><p class="act-contacto">Uri Arcodaci / Martu Gascue</p></div>
             </article>
-            <article class="flex flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar">
-              <h4 class="text-xl font-extrabold">Capilla Santuario</h4>
-              <p class="mt-2 text-pizarra-oscuro/80">Día de Carlo Acutis (el 12 de cada mes), misa de brasileros, misa de universitarios y novenas.</p>
-              <div class="mt-auto"><p class="mt-4 text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> Todo el año</p></div>
+            <article class="actividad group flex cursor-pointer flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 border-t-8 border-ambar transition hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-agua" tabindex="0" role="button" aria-haspopup="dialog" data-dim="Anuncio" data-dimcolor="bg-ambar" data-icono="fa-solid fa-bullhorn">
+              <h4 class="act-nombre text-xl font-extrabold">Capilla Santuario</h4>
+              <p class="act-desc mt-2 text-pizarra-oscuro/80">Día de Carlo Acutis (el 12 de cada mes), misa de brasileros, misa de universitarios y novenas.</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+                <p class="text-sm font-bold text-pizarra"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i> <span class="act-cuando">Todo el año</span></p>
+                <span class="inline-flex items-center gap-1 text-sm font-bold text-terracota">Ver más <i class="fa-solid fa-plus text-xs transition group-hover:rotate-90" aria-hidden="true"></i></span>
+              </div>
+              <div class="act-extra" hidden><p class="act-info">Celebraciones especiales durante el año. Por ejemplo, los 12 de cada mes celebramos a Carlo Acutis y se impone su reliquia al finalizar las misas.</p><p class="act-contacto">Jose Aguirre</p></div>
             </article>
           </div>
         </div>
@@ -343,6 +439,36 @@
     </section>
 
     
+    <div id="actFicha" class="fixed inset-0 z-[60] flex items-end justify-center bg-black/60 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="actNombre" hidden>
+      <div class="relative max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-3xl bg-crema text-pizarra-oscuro shadow-2xl sm:rounded-3xl">
+        <button id="actCerrar" type="button" class="absolute right-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-pizarra-oscuro shadow" aria-label="Cerrar"><i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i></button>
+        <div id="actCabecera" class="px-6 pb-7 pt-8 text-white">
+          <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] opacity-90"><i id="actIcono" aria-hidden="true"></i> <span id="actDim"></span></p>
+          <h3 id="actNombre" class="mt-2 pr-10 font-display text-2xl uppercase tracking-tight sm:text-3xl"></h3>
+        </div>
+        <div class="space-y-5 px-6 pb-6 pt-6 sm:px-8">
+          <p id="actDesc" class="text-lg font-semibold leading-relaxed"></p>
+          <p id="actInfo" class="leading-relaxed text-pizarra-oscuro/85"></p>
+          <dl class="grid gap-3 sm:grid-cols-2">
+            <div class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-black/5">
+              <dt class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-pizarra"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Cuándo</dt>
+              <dd id="actCuando" class="mt-1 font-semibold"></dd>
+            </div>
+            <div class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-black/5">
+              <dt class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-pizarra"><i class="fa-regular fa-user" aria-hidden="true"></i> Responsable</dt>
+              <dd id="actContacto" class="mt-1 font-semibold"></dd>
+            </div>
+          </dl>
+          <a href="../colabora/#formulario" class="flex items-center justify-center gap-2 rounded-full bg-terracota px-6 py-3.5 font-bold text-white shadow hover:bg-terracota-oscuro transition"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Quiero sumarme</a>
+        </div>
+        <div class="sticky bottom-0 flex items-center justify-between gap-3 border-t border-black/5 bg-crema/95 px-4 py-3 backdrop-blur">
+          <button id="actAnt" type="button" class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2.5 text-sm font-bold shadow-sm ring-1 ring-black/10 hover:bg-crema-oscuro"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Anterior</button>
+          <span id="actNum" class="text-sm font-semibold text-pizarra-oscuro/60"></span>
+          <button id="actSig" type="button" class="inline-flex items-center gap-2 rounded-full bg-pizarra px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-pizarra-oscuro">Siguiente <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </div>
+
     <section id="valores" class="scroll-mt-20 relative overflow-hidden bg-agua py-20">
       <div class="nube absolute -left-24 top-10 h-72 w-[36rem]" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -444,7 +570,7 @@
   <footer id="contacto" class="bg-pizarra-oscuro text-white">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
       <div>
-        <img src="../../img/logo.png" alt="" class="h-16 w-auto rounded-xl bg-white/90 p-1" />
+        <img src="../../img/logo.png" alt="" class="h-16 w-auto" />
         <p class="mt-3 font-display uppercase tracking-wide">Parroquia San Lucas</p>
         <p class="font-script text-sm leading-loose text-agua-claro">capilla de jóvenes</p>
         <p class="mt-2 text-sm text-white/80">Seguimos a Jesús en medio del mundo.</p>
@@ -483,6 +609,6 @@
       © <span id="anio">2026</span> Parroquia San Lucas · Arquidiócesis de Buenos Aires. Todos los derechos reservados.
     </div>
   </footer>
-  <script src="../../js/sitio.js"></script>
+  <script src="../../js/sitio.js?v=c7fda49a"></script>
 </body>
 </html>

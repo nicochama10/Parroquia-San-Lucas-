@@ -57,8 +57,6 @@ const PRODUCTOS = [
     es: ['Remera Virgen de Luján', 'Adelante: «mi casa.» Atrás: Virgen de Luján.'], pt: ['Camiseta Virgem de Luján', 'Frente: «mi casa.» Costas: Virgem de Luján.'] },
   { id: 'cuadro-pier-giorgio', tipo: 'Santería', foto: 'cuadro-pier-giorgio.jpg', precio: 15000,
     es: ['Cuadro Pier Giorgio', 'Marco de madera.'], pt: ['Quadro de Pier Giorgio', 'Moldura de madeira.'] },
-  { id: 'cuadro-carlo', tipo: 'Santería', foto: 'cuadro-carlo-acutis.jpg', precio: 15000,
-    es: ['Cuadro Carlo Acutis', 'Marco de madera.'], pt: ['Quadro de Carlo Acutis', 'Moldura de madeira.'] },
   { id: 'mate-bombilla', tipo: 'Santería', foto: 'mate-bombilla.jpg', precio: 30000,
     es: ['Mate + bombilla', 'Mate de cerámica Un mate con Dios.'], pt: ['Cuia de chimarrão + bomba', 'Cuia de cerâmica «Un mate con Dios».'] },
 ];
@@ -112,7 +110,14 @@ const $ = id => document.getElementById(id);
 })();
 
 // ---------- Proyecto Santuario: el poema aparece solo si tiene texto ----------
-document.querySelectorAll('.poema').forEach(f => { if (f.querySelector('.poema-texto').textContent.trim()) f.hidden = false; });
+document.querySelectorAll('.poema').forEach(f => {
+  const caja = f.querySelector('.poema-texto');
+  if (caja.textContent.trim()) { f.hidden = false; return; }
+  // El poema se guarda aparte, en poema.txt (en la carpeta principal), para que no se pierda al actualizar la web
+  fetch(`${ROOT}poema.txt`, { cache: 'no-cache' }).then(r => r.ok ? r.text() : '').then(txt => {
+    if (txt.trim()) { caja.textContent = txt.trim(); f.hidden = false; }
+  }).catch(() => {});
+});
 
 // ---------- Botones "Ver más" que despliegan un bloque ----------
 document.querySelectorAll('.desplegar').forEach(b => b.addEventListener('click', () => {
@@ -122,6 +127,51 @@ document.querySelectorAll('.desplegar').forEach(b => b.addEventListener('click',
   b.querySelector('span').textContent = abrir ? t('Ver menos', 'Ver menos') : t('Ver más', 'Ver mais');
   b.querySelector('i').className = `fa-solid fa-chevron-${abrir ? 'up' : 'down'} text-xs`;
 }));
+
+// ---------- Ficha (pop-up) de cada actividad ----------
+(() => {
+  const ficha = $('actFicha'); if (!ficha) return;
+  const tarjetas = [...document.querySelectorAll('.actividad')];
+  let lista = tarjetas, actual = 0, origen = null;
+  const visibles = () => tarjetas.filter(c => !c.closest('.dimension').hidden);
+  const mostrar = i => {
+    actual = (i + lista.length) % lista.length;
+    const c = lista[actual];
+    $('actCabecera').className = `px-6 pb-7 pt-8 ${c.dataset.dimcolor} ${c.dataset.dimcolor === 'bg-menta' ? 'text-pizarra-oscuro' : 'text-white'}`;
+    $('actIcono').className = c.dataset.icono;
+    $('actDim').textContent = c.dataset.dim;
+    $('actNombre').textContent = c.querySelector('.act-nombre').textContent;
+    $('actDesc').textContent = c.querySelector('.act-desc').textContent;
+    const info = c.querySelector('.act-info').textContent.trim();
+    $('actInfo').textContent = info; $('actInfo').hidden = !info;
+    $('actCuando').innerHTML = c.querySelector('.act-cuando').innerHTML;
+    $('actContacto').textContent = c.querySelector('.act-contacto').textContent;
+    $('actNum').textContent = `${actual + 1} / ${lista.length}`;
+    ficha.querySelector('.overflow-y-auto').scrollTop = 0;
+  };
+  const abrir = c => { origen = c; lista = visibles(); mostrar(lista.indexOf(c)); ficha.hidden = false; document.body.style.overflow = 'hidden'; $('actCerrar').focus(); };
+  const cerrar = () => { ficha.hidden = true; document.body.style.overflow = ''; if (origen) origen.focus(); };
+  tarjetas.forEach(c => {
+    c.addEventListener('click', e => { if (e.target.closest('a')) return; abrir(c); });
+    c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(c); } });
+  });
+  $('actCerrar').addEventListener('click', cerrar);
+  $('actAnt').addEventListener('click', () => mostrar(actual - 1));
+  $('actSig').addEventListener('click', () => mostrar(actual + 1));
+  ficha.addEventListener('click', e => { if (e.target === ficha) cerrar(); if (e.target.closest('#actCuando a, #actFicha a[href*="colabora"]')) cerrar(); });
+  document.addEventListener('keydown', e => {
+    if (ficha.hidden) return;
+    if (e.key === 'Escape') cerrar();
+    if (e.key === 'ArrowLeft') mostrar(actual - 1);
+    if (e.key === 'ArrowRight') mostrar(actual + 1);
+  });
+  let x0 = null;
+  ficha.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  ficha.addEventListener('touchend', e => {
+    if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 60) mostrar(actual + (dx < 0 ? 1 : -1));
+  });
+})();
 
 // ---------- Lo que hacemos (Nosotros) ----------
 (() => {
@@ -162,7 +212,7 @@ document.querySelectorAll('.desplegar').forEach(b => b.addEventListener('click',
   const iniciales = n => n.replace(/^Hna\.\s|^Ir\.\s/, '').split(' ').filter(p => p.length > 2).slice(0, 2).map(p => p[0]).join('');
   const retrato = (s, tam) => `<span class="absolute inset-0 flex items-center justify-center font-display ${tam} text-white" aria-hidden="true">${iniciales(s.nombre)}</span>
       <img src="${ROOT}img/santos/${s.foto}.jpg" alt="${t('Foto de', 'Foto de')} ${s.nombre}" loading="lazy" class="relative h-full w-full object-cover" onerror="this.remove()" />`;
-  lista.innerHTML = santos.map((s, i) => `<li class="list-none">
+  lista.innerHTML = santos.map((s, i) => `<li class="list-none w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-0.667rem)] lg:w-[calc(25%-0.75rem)] xl:w-[calc(16.666%-0.834rem)]">
     <button type="button" class="santo-btn group flex h-full w-full flex-col items-center rounded-3xl bg-white/5 p-4 text-center ring-1 ring-white/10 hover:bg-white/10 transition" data-i="${i}" aria-haspopup="dialog">
       <div class="relative mx-auto h-28 w-28 overflow-hidden rounded-full ${s.color} ring-4 ring-white/20 transition group-hover:ring-agua">${retrato(s, 'text-3xl')}</div>
       <p class="mt-3 text-xs font-bold uppercase tracking-wider text-agua">${s.titulo}</p>
